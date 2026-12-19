@@ -1,243 +1,466 @@
-/* ===================================
-   MOBILE HEADER (NEW)
-=================================== */
 
-.mobile-header{
-    display:none;
-}
-
+  /* ===================================
+             TOP BAR
+     =================================== */
 @media (max-width:768px){
-
-    /* Hide Desktop Elements */
-    .top-bar,
-    .header,
-    .navbar{
-        display:none;
-    }
-
-    /* Show Mobile Header */
-    .mobile-header{
-        display:block;
-        background:#181818;
-        padding:15px;
-    }
-
-    /* Top Row */
-
-    .mobile-top{
-        display:flex;
-        justify-content:space-between;
-        align-items:center;
-        margin-bottom:15px;
-    }
-    /* Mobile Logo */
-
-  .mobile-logo a{
+.top-bar{
+    display:block;
+    padding:5px 0;
+}
+.top-bar .container{
     display:flex;
     align-items:center;
-    text-decoration:none;
+    justify-content:space-between;
+    gap:8px;
+    padding:0 8px;
 }
 
-.mobile-logo img{
-    width:170px;
+.top-left{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    white-space:nowrap;
+    font-size:clamp(8px, 1.8vw, 12px);
+}
+
+.top-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    white-space:nowrap;
+    font-size:clamp(8px, 1.8vw, 12px);
+}
+
+
+/* ===================================
+   MOBILE HEADER - LOGO, SEARCH & ICONS
+=================================== */
+
+/* ===================================
+   MOBILE HEADER - NEW LAYOUT
+=================================== */
+
+.header{
+    display:block;
+    width:100%;
+    padding:0;
+    background:#181818;
+}
+
+.header .container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:0px;
+    padding:0 10px;
+}
+
+/* LOGO */
+
+.logo{
+    flex:0 1 auto;
+    min-width:0;
+    position:static;
+    margin-top:-8px;
+    margin-bottom:-18px;
+}
+
+.logo a{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:clamp(130px, 80vw, 150px);
     height:auto;
     display:block;
 }
 
-    .mobile-icons{
-        display:flex;
-        gap:16px;
-    }
+/* HEADER ICONS */
 
-    .mobile-icons i{
-        font-size:22px;
-        color:#fff;
-    }
-
-    /* Bottom Row */
-
-    .mobile-bottom{
-        display:flex;
-        gap:10px;
-        align-items:center;
-    }
-
-    .mobile-search{
-        flex:1;
-        display:flex;
-    }
-
-    .mobile-search input{
-        width:100%;
-        height:45px;
-        border:none;
-        outline:none;
-        padding:0 12px;
-        border-radius:8px 0 0 8px;
-    }
-
-    .mobile-search button{
-        width:55px;
-        border:none;
-        background:#d4af37;
-        border-radius:0 8px 8px 0;
-    }
-
-    .mobile-category-btn{
-        display:flex;
-        align-items:center;
-        gap:8px;
-        padding:0 15px;
-        height:45px;
-        background:#232323;
-        color:#fff;
-        border:1px solid #d4af37;
-        border-radius:8px;
-        white-space:nowrap;
-        cursor:pointer;
-    }
-
-
-
-/*mobile catagori dropdown*/
-
-.mobile-menu{
-    display:none;
-    background:#181818;
-    padding:15px;
-    border-radius:10px;
-    margin-top:10px;
+.header-icons{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:14px;
+    flex:0 0 auto;
+    position:static;
+    top:auto;
 }
 
-.mobile-menu ul{
-    list-style:none;
+.header-icons a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
 
-.mobile-menu li{
-    color:white;
-    padding:12px;
-    border-bottom:1px solid #333;
+.header-icons i{
+    color:#fff;
+    font-size:26px;
+    transition:.3s;
+}
+
+/* SEARCH BAR */
+
+.search-box{
+    order:3;
+    flex:1 1 100%;
+    display:flex;
+    width:100%;
+    max-width:none;
+    margin:0;
+    position:static;
+    top:auto;
+}
+
+.search-box input{
+    width:100%;
+    min-width:0;
+    height:36px;
+    padding:0 10px;
+    border:none;
+    outline:none;
+    background:#fcfbfb;
+    color:#726969;
+    border-radius:6px 0 0 6px;
+    font-size:13px;
+}
+
+.search-box button{
+    flex:0 0 42px;
+    width:42px;
+    height:36px;
+    border:none;
+    background:#d4af37;
+    border-radius:0 6px 6px 0;
+    font-size:15px;
 }
 
 
-.mobile-menu.active{
-    display:block;
+/* ==============================
+   MOBILE CATEGORY DROPDOWN
+============================== */
+/* 1. NAVBAR & MAIN MENU */
+.navbar .container {
+    padding: 0 clamp(8px, 3vw, 14px);
 }
 
-.mobile-header{
-    position:relative;
+.nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: clamp(12px, 4vw, 20px);
+    padding: clamp(8px, 2.5vw, 12px) 0;
+    margin: 0;
+    list-style: none;
 }
 
-
-.mobile-menu{
-    display:none;
-    position:absolute;
-    top:110px;
-    left:15px;
-    right:15px;
-    background:#181818;
-    padding:15px;
-    border-radius:10px;
-    z-index:9999;
+.nav-menu > li {
+    margin: 0;
 }
 
+.nav-menu > li > a {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(4px, 1.5vw, 6px);
+    font-size: clamp(0.82rem, 3.4vw, 0.92rem);
+    padding: clamp(6px, 1.8vw, 8px) clamp(8px, 2.5vw, 12px);
+    border-radius: clamp(4px, 1.5vw, 6px);
+    text-decoration: none;
+    white-space: nowrap;
+}
 
-.mobile-menu.active{
-    display:block;
+/* 2. CATEGORY DROPDOWN (Sirf Button / Trigger) */
+.category-dropdown {
+    position: relative;
+    width: auto;
+}
+
+.category-dropdown > a,
+.nav-menu > li.category-dropdown > a,
+.nav-menu > li.category-dropdown > button {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(4px, 1.5vw, 8px);
+    width: fit-content;
+    max-width: max-content;
+    padding: 2px 3px;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+/* 3. CATEGORY MENU (Andar ki list) */
+.category-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    width: max-content;
+    min-width: 210px;
+    max-width: 92vw;
+    max-height: 70vh;
+    overflow-y: auto;
+    overflow-x: auto;
+    box-sizing: border-box;
+    padding: clamp(6px, 2vw, 10px);
+    margin: 0;
+    list-style: none;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: clamp(6px, 2vw, 10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+.category-dropdown.active .category-menu {
+    display: block;
+}
+
+.category-menu ul,
+.category-menu .sub-category-menu {
+    width: max-content;
+    min-width: 210px;
+    max-width: 92vw;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+.category-menu li {
+    position: static !important;
+    width: 100%;
+    margin: 0;
+}
+
+.category-menu li > a {
+    white-space: nowrap;
+}
+
+.category-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: clamp(7px, 2vw, 9px) clamp(8px, 2.5vw, 12px);
+    font-size: clamp(0.82rem, 3.2vw, 0.9rem);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Subcategories */
+.category-menu .sub-category {
+    position: static !important;
+    display: block !important;
+    width: 100%;
+    padding-left: clamp(12px, 4vw, 18px);
+    margin: 2px 0 6px 0;
+    list-style: none;
+    border-left: 1px solid #cca55e;
+}
+
+.category-menu .sub-category a {
+    font-size: clamp(0.78rem, 3vw, 0.86rem);
+    color: #cccccc;
+    padding: clamp(5px, 1.5vw, 7px) clamp(8px, 2vw, 10px);
+}
+
+.category-menu a i.fa-angle-right {
+    display: none;
+}
+/* ==============================
+    Home shop About contact
+============================== */
+.nav-menu {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0px;
+    padding: clamp(6px, 2vw, 10px) 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav-menu > li.category-dropdown {
+  flex: 0 0 auto !important;
+  width: fit-content !important;
+  max-width: fit-content !important;
+}
+.nav-menu > li.category-dropdown > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 5px !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  padding: 5px 8px !important; /* pehla number upar-neeche, doosra dayen-bayen */
+  box-sizing: border-box !important;
+}
+
+.nav-menu > li.category-dropdown > a i,
+.nav-menu > li.category-dropdown > a svg {
+  margin-left: 0 !important;
+}
+.nav-menu > li:not(.category-dropdown) {
+    margin: 0;
+}
+
+.nav-menu > li:not(.category-dropdown) > a {
+    display: inline-flex;
+    align-items: center;
+    font-size: clamp(0.72rem, 2.8vw, 0.82rem);
+    padding: 4px 5px;
+    text-decoration: none;
+    white-space: nowrap;
 }
 /* =========================
    MOBILE HERO
 ========================= */
-    .hero .container{
-        padding:25px 20px;      /* Hero کے اندر جگہ */
-        min-height:auto;         /* Height خود Adjust ہوگی */
+ .hero{
+    background:#0f0d13;
+    padding:0 1vmin;  /* Hero کے اوپر نیچے کا فاصلہ */ 
+    margin-bottom: 0;               
+}
+.hero .container{
+     border:0.5vw solid #cca55e;     /* Golden Border */
+     border-radius:2vw;           /* گول کنارے */
+
+   /* padding: top right bottom left;*/
+     padding: 1vh 0.5vw 1vh 0.5vw;
+     min-height:1.01vh; 
     }
 
-    .hero-area{
-        flex-direction:column;   /* Image نیچے آ جائے */
-        gap:20px;                /* Text اور Image کا فاصلہ */
-        text-align:center;       /* Text درمیان میں */
-    }
+.hero-area{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    gap:0;
+}
 
-    .hero-content{
-        order:1;
-    }
+.hero-content{
+    flex:1 1 48%;
+    min-width:0;
+}
+.hero-content small{
+    color:#d4af37;
+    font-size:clamp(8px, 2.1vw, 14px);
+    line-height:1.3;
+    margin-bottom:0.1em;           /* نیچے کم فاصلہ */
+}
+.hero-content h1{
+    margin:0;
+    font-size:clamp(15px, 4vw, 26px);
+    line-height:1.2;
+}
+
+.maximum-pleasure{
+    color:#cca55e;
+    font-size:clamp(10px, 2.7vw, 17px);
+    font-weight:600;
+    line-height:1.3;
+    margin-bottom:0.3em;
+}
+
+.hero-content p{
+    color:#bbbbbb;
+    font-size:clamp(9px, 2.3vw, 14px);
+    line-height:1.4;
+    margin-bottom:0.5em;
+}
 
 .hero-image{
     order:2;
-
-    flex:1.3;
+    flex:1 1 52%;
+    min-width:0;
     display:flex;
     justify-content:center;
     align-items:center;
+    padding:0;
+    margin:0;
 }
-
-    .maximum-confidence,
-    .maximum-pleasure{
-        font-size:32px;          /* Mobile Heading */
-    }
-
-    .hero-content p{
-        font-size:15px;
-        line-height:1.6;
-    }
 .hero-image img{
     width:100%;
-    max-width:320px;
+    max-width:100%;
     height:auto;
+    max-height:clamp(110px, 30vw, 220px);
     object-fit:contain;
+    transform:scale(1.0);
+    padding:0;
+    position:relative;
+    top:-15px;  /* photo upar jayegi. */
+    top:10px;  /* photo neeche jayegi.*/
+    left:10px;  /* photo right jayegi.*/
+    left:-10px;  /* photo left jayegi.*/
 }
 
-    .shop-btn{
-        display:inline-block;    /* Button اپنی Width پر رہے */
-        padding:12px 30px;
-    }
-
-    /* =========================
-   MOBILE FEATURES
-========================= */
-    .feature-grid{
+.shop-btn{
+    display:inline-block;
+    background:#cca55e;
+    color:#111;
+    padding:clamp(5px, 1vh, 9px) clamp(8px, 2vw, 14px);
+    border-radius:8px;
+    font-size:clamp(9px, 2.2vw, 13px);
+    font-weight:600;
+    text-decoration:none;
+    transition:.3s ease;
+}
+      /* =========================
+            MOBILE FEATURES
+       ========================= */
+    .features{
+    margin-top:1px;
+    margin-bottom:-10px;
+    padding-top:10px;
+}
+.feature-grid{
         display:grid;
         grid-template-columns:repeat(2,1fr); /* ایک لائن میں 2 باکس */
-        gap:15px;                            /* باکس کے درمیان فاصلہ */
+        gap:clamp(3px, 1vw, 8px);                            /* باکس کے درمیان فاصلہ */
     }
+   
 
     .feature-box{
-        padding:18px 12px;                   /* اندر مناسب جگہ */
+       padding:clamp(6px, 1.5vw, 10px) clamp(5px, 1vw, 8px);   /* اندر مناسب جگہ */
         text-align:center;                   /* سب درمیان میں */
     }
 
     .feature-box i{
-        font-size:24px;                      /* آئیکن سائز */
-        margin-bottom:10px;
+        font-size:clamp(14px, 3vw, 18px);    /* آئیکن سائز */
+        margin-bottom:8px;
     }
 
     .feature-box h3{
-        font-size:15px;                      /* عنوان */
+        font-size:clamp(8px, 2vw, 9px);   /* عنوان */
         margin-bottom:6px;
     }
 
     .feature-box p{
-        font-size:13px;                      /* پیراگراف */
+        font-size:clamp(7px, 1vw, 6px);    /* پیراگراف */
         line-height:1.4;
     }
 
-    /* =========================
+      /* =========================
    MOBILE PRODUCT TITLES & VIEW ALL BUTTON
-========================= */
+      ========================= */
+
+
 
 .latest-products-title h2 .latest,
 .latest-products-title h2 .products,
 .featured-products-title h2 .feature,
 .featured-products-title h2 .products{
 
-    font-size:28px;
+    font-size:23px;
 
 }
 
 
 /* VIEW ALL BUTTON */
-
 .latest-products-title a,
 .featured-products-title a{
 
@@ -251,6 +474,7 @@
     text-decoration:none;
     display:inline-block;
     transition:.3s ease;
+    display:flex;
 
 }
 
@@ -263,82 +487,76 @@
 
 }
 /* =========================
-   MOBILE LATEST PRODUCTS & Category Products
+   MOBILE LATEST PRODUCTS & CATEGORY PRODUCTS
 ========================= */
 
 .latest-products-grid{
     display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:15px;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:clamp(10px, 3.6vw, 15px);
 }
-
 
 .latest-products .product-card,
 .category-products .product-card{
-
-    padding:12px;
+    padding:clamp(3px, 2vw, 6px) clamp(3px, 2vw, 6px) clamp(2px, 1vw, 5px);
     border-radius:12px;
     overflow:hidden;
     background:#1a1a1a !important;
     height:100% !important;
     display:flex;
     flex-direction:column;
+    justify-content:flex-start;
 }
-
 
 .latest-products .product-image,
 .category-products .product-image{
-    padding:5px !important;
-    height:160px !important;
+    padding:clamp(4px, 1.5vw, 8px) !important;
+    height:clamp(125px, 34vw, 160px) !important;
     flex-shrink:0;
     order:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
+
 .latest-products .product-info,
 .category-products .product-info{
     order:2;
-}
-.latest-products .product-info h3,
-.category-products .product-info h3{
-    margin-top:8px;
-}
-.latest-products .product-info p,
-.category-products .product-info p{
-    margin-top:6px;
+    padding:4px 2px 0;
+    line-height:1.2;
 }
 
-
-.latest-products .product-card,
+.latest-products .product-card img,
 .category-products .product-card img{
-
     width:100%;
-    height:140px;
+    height:100%;
+    max-height:140px;
     object-fit:contain;
-    margin-bottom:10px;
 }
-.latest-products .product-card,
-.category-products .product-card h3{
 
-    font-size:14px;
-    margin:8px 0;
+.latest-products .product-card h3,
+.category-products .product-card h3{
+    font-size:clamp(14px, 3vw, 16px);
     line-height:1.4;
     min-height:40px;
     text-align:center;
-    margin-top:-5px;
-    margin-bottom:4px;
+    margin-top:-20px;
+    margin-bottom:-15px;/*es say star bohot nichy chelay jata han*/
 }
-.latest-products .product-card,
-.category-products .product-card p{
 
-    font-size:18px;
+.latest-products .product-card p,
+.category-products .product-card p{
+    font-size:clamp(15px, 4.5vw, 20px);
     font-weight:800;
     color:#d4af37;
-    margin:8px 0;
-    padding:8px;
+    margin:2px 0;
+    padding:3px;
     text-align:center;
     border-radius:8px;
-    margin-top:-5px;
-    margin-bottom:0;
+    margin-top:-15px;  /*price ko uper layjati ha */
+    margin-bottom: 0;
 }
+
 /* =========================
    MOBILE New featured PRODUCTS
 ========================= */
@@ -346,14 +564,13 @@
 .featured-products .product-grid{
     display:grid;
     grid-template-columns:repeat(2,1fr);
-    gap:15px;
+    gap:clamp(10px, 4vw, 18px);
 }
 
 
 .featured-products .product-card{
-
-    padding:12px;
-    border-radius:12px;
+    padding:clamp(3px, 2vw, 6px) clamp(3px, 2vw, 6px) clamp(2px, 1vw, 5px);
+    border-radius:clamp(10px, 3.3vw, 14px);
     overflow:hidden;
     background:#1a1a1a !important;
     height:100% !important;
@@ -363,8 +580,8 @@
 
 
 .featured-products .product-image{
-    padding:5px !important;
-    height:160px !important;
+    padding:clamp(4px, 1.4vw, 7px) !important;
+    height:clamp(125px, 36vw, 165px) !important;
     flex-shrink:0;
     order:1;
 }
@@ -372,53 +589,46 @@
     order:2;
 }
 .featured-products .product-info h3{
-    margin-top:8px;
+    margin-top:clamp(6px, 2.2vw, 10px);
 }
 .featured-products .product-info p{
-    margin-top:6px;
+    margin-top:clamp(4px, 1.7vw, 8px);
 }
 
 
 .featured-products .product-card img{
-
     width:100%;
-    height:140px;
+    height:clamp(105px, 31vw, 140px);
     object-fit:contain;
-    margin-bottom:10px;
-
+    margin-bottom:clamp(6px, 2.8vw, 12px);
 }
 
 
 .featured-products .product-card h3{
-
-    font-size:14px;
-    margin:8px 0;
+    font-size:clamp(12.5px, 3.8vw, 16px);
     line-height:1.4;
-    min-height:40px;
+    min-height:clamp(36px, 11vw, 44px);
     text-align:center;
-    margin-top:-5px;
-    margin-bottom:4px;
-
+    margin-top:clamp(-50px, -3vw, -30px);
+    margin-bottom:clamp(-20px, -5.5vw, -12px);
 }
 
 
 .featured-products .product-card p{
-
-    font-size:18px;
+    font-size:clamp(15px, 4.5vw, 20px);
     font-weight:800;
     color:#d4af37;
-    margin:8px 0;
-    padding:8px;
+    padding:clamp(2px, 0.8vw, 4px);
     text-align:center;
-    border-radius:8px;
-    margin-top:-5px;
+    border-radius:clamp(6px, 2.2vw, 9px);
+    margin-top:clamp(-15px, -4.2vw, -10px);
     margin-bottom:0;
 }
-
 
 /* =========================
    MOBILE FEATURED PRODUCTS END
 ========================= */
+
 
 
 
@@ -605,8 +815,9 @@ footer{
 ========================= */
 
 #related-products{
-    grid-template-columns:repeat(2,1fr);
-    gap:15px;
+   display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:clamp(10px, 3.6vw, 15px);
 }
 
 .related-products{
@@ -619,20 +830,51 @@ footer{
 }
 
 #related-products .product-card{
-    padding:15px;
+    padding:clamp(3px, 2vw, 6px) clamp(3px, 2vw, 6px) clamp(2px, 1vw, 5px);
+    border-radius:12px;
+    overflow:hidden;
+    background:#1a1a1a !important;
+    height:100% !important;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
 }
 
+.related-products .product-image{
+    padding:clamp(4px, 1.5vw, 8px) !important;
+    height:clamp(125px, 34vw, 160px) !important;
+    flex-shrink:0;
+    order:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
 #related-products .product-card img{
-    height:160px;
+    width:100%;
+    height:100%;
+    max-height:140px;
+    object-fit:contain;
 }
 
 #related-products .product-card h3{
-    font-size:15px;
-    min-height:45px;
+    font-size:clamp(14px, 3vw, 16px);
+    line-height:1.4;
+    min-height:40px;
+    text-align:center;
+    margin-top:-20px;
+    margin-bottom:-15px;/*es say star bohot nichy chelay jata han*/
 }
 
 #related-products .product-card p{
-    font-size:18px;
+     font-size:clamp(15px, 4.5vw, 20px);
+    font-weight:800;
+    color:#d4af37;
+    margin:2px 0;
+    padding:3px;
+    text-align:center;
+    border-radius:8px;
+    margin-top:-15px;  /*price ko uper layjati ha */
+    margin-bottom: 0;
 }
 
 #related-products .product-card a{
@@ -640,6 +882,7 @@ footer{
     padding:10px;
     font-size:14px;
 }
+
 
 /* =========================
    SHOP Page
