@@ -1,7 +1,73 @@
 [
+
     {
+  "name": "Female Products",
+  "slug": "female-products",
+  "subcategories": [
+     {
+     "name": "Face Cream",
+     "slug": "face-cream",
+     "link": "category.html?cat=face-cream"
+        },
+    {
+      "name": "Female Secret Products",
+      "slug": "female-secret-products",
+      "link": "category.html?cat=female-secret-products",
+      "subcategories": [
+        {
+          "name": "Breast Enlargement",
+          "slug": "breast-enlargement",
+          "link": "category.html?cat=breast-enlargement"
+        },
+        {
+          "name": "Breast Reduction",
+          "slug": "breast-reduction",
+          "link": "category.html?cat=breast-reduction"
+        },
+        {
+          "name": "Hip Enlargement",
+          "slug": "hip-enlargement",
+          "link": "category.html?cat=hip-enlargement"
+        },
+        {
+          "name": "Hip Reduction",
+          "slug": "hip-reduction",
+          "link": "category.html?cat=hip-reduction"
+        }
+      ]
+    }
+  ]
+},
+
+    {
+        "name": "Skin Care",
+        "slug": "skin-care",
+        "subcategories": [
+            {
+                "name": "Sunscreen",
+                "slug": "sunscreen",
+                "link": "category.html?cat=sunscreen"
+            },
+            {
+                "name": "After Sun Screen",
+                "slug": "after-sun-screen",
+                "link": "category.html?cat=after-sun-screen"
+            }
+    
+  ]
+},
+     {
         "name": "Male Products",
         "slug": "male-products",
+        "subcategories": [
+            {
+                "name": "Hair Care",
+                "slug": "hair-care",
+                "link": "category.html?cat=hair-care"
+            },
+    {
+        "name": "Male Secret Products",
+        "slug": "male-secret-products",
         "subcategories": [
             {
                 "name": "Delay Spray",
@@ -9,79 +75,30 @@
                 "link": "category.html?cat=delay-spray"
             },
             {
-                "name": "Male Oil",
-                "slug": "male-oil",
-                "link": "category.html?cat=male-oil"
-            },
-            {
-                "name": "Male Tablets",
-                "slug": "male-tablets",
-                "link": "category.html?cat=male-tablets"
-            },
-
-             {
-                "name": "Hair Care",
-                "slug": "hair-care",
-                "link": "category.html?cat=hair-care"
+                "name": "Anal Lubricant",
+                "slug": "anal-lubricant",
+                "link": "category.html?cat=anal-lubricant"
             }
-
         ]
-    },
-     {
+        }
+  ]
+},
+        {
         "name": "Women's Fashion",
         "slug": "women's-fashion",
         "subcategories": [
-               {
-                "name": "Undergarments",
-                "slug": "undergarments",
-                "link": "category.html?cat=undergarments"
-            },
             {
-                "name": "Women Dresses",
-                "slug": "women-resses",
-                "link": "category.html?cat=women-resses"
+                "name": "Tailor Shop",
+                "slug": "tailor-shop",
+                "link": "category.html?cat=tailor-shop"
             },
-           
-            {
-                "name": "Kids Wear",
-                "slug": "kids-wear",
-                "link": "category.html?cat=kids-wear"
-            }
-        ]
-    },
 
-    {
-        "name": "Female Products",
-        "slug": "female-products",
-        "subcategories": [
-            {
-                "name": "Female Oil",
-                "slug": "female-oil",
-                "link": "category.html?cat=female-oil"
-            },
-           
-            {
-                "name": "Female Care",
-                "slug": "female-care",
-                "link": "category.html?cat=female-care"
+             {
+                "name": "Womens Undergarments",
+                "slug": "womens-undergarments",
+                "link": "category.html?cat=womens-undergarments"
             }
-        ]
-    },
 
-    {
-        "name": "Other Categories",
-        "slug": "other-categories",
-        "subcategories": [
-            {
-                "name": "Condoms",
-                "slug": "condoms",
-                "link": "category.html?cat=condoms"
-            },
-            {
-                "name": "Lubricants",
-                "slug": "lubricants",
-                "link": "category.html?cat=lubricants"
-            }
         ]
-    }
+       }
 ]
